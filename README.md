@@ -1,4 +1,4 @@
-# -<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -183,7 +183,7 @@ const supabaseClient = createClient(supabaseUrl, supabaseKey);
     const { createClient } = supabase;
 
     // TODO: Replace these placeholders with your actual Supabase project details:
-    const supabaseUrl = 'https://ofgcasgjjonmuvxrbqfk.supabase.co;  // Replace with your Supabase URL
+    const supabaseUrl = 'https://ofgcasgjjonmuvxrbqfk.supabase.co';  // Replace with your Supabase URL
     const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9mZ2Nhc2dqam9ubXV2eHJicWZrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjYwNjM0MzksImV4cCI6MjA4MTYzOTQzOX0.FacxSKaU0JRG2ANt-TldoZkZPVa4M-bCrVI4pw1cv2I';  // Replace with your Supabase Key
 
     // Create the Supabase client
